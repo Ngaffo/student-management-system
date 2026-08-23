@@ -1,0 +1,11 @@
+name: student_management_system
+description: Application CLI Dart de gestion scolaire avec persistance JSON.
+version: 1.0.0
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  test: ^1.25.0
+
+executables:
+  student_management: student_management
